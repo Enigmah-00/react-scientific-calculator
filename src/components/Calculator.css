@@ -1,0 +1,106 @@
+:root {
+  --btn-h: 56px;
+  --gap: 10px;
+  --equal-w: 84px;
+}
+
+.calculator {
+  width: 520px;
+  margin: 40px auto;
+  padding: 22px;
+  border-radius: 14px;
+  background: #1f1f23;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+  color: #fff;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* Display */
+.display {
+  background: #000;
+  color: #b2ff7f;
+  font-size: 28px;
+  text-align: right;
+  padding: 14px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  min-height: 56px;
+  box-shadow: inset 0 -2px 6px rgba(0,0,0,0.6);
+  overflow-x: auto;
+}
+
+/* Top function grid: 6 columns */
+.func-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: var(--gap);
+  margin-bottom: 14px;
+}
+
+/* main area - numeric grid + tall equal */
+.main-grid {
+  display: flex;
+  gap: var(--gap);
+  align-items: flex-start;
+}
+
+/* Numeric grid: standard 4-column keypad to keep perfect alignment */
+.num-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--gap);
+  flex: 1;
+}
+
+/* Button base */
+button {
+  background: #2f2f33;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  height: var(--btn-h);
+  font-size: 18px;
+  cursor: pointer;
+  transition: transform .08s ease, filter .08s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+button:hover { filter: brightness(1.06); transform: translateY(-1px); }
+button:active { transform: translateY(0); }
+
+/* Special colors */
+button.clear { background: #e04b4b; }      /* C */
+button.delete { background: #6c757d; }     /* Del */
+button.operator { background: #ff9f1a; }   /* + - * / */
+button.equal { background: #28a745; color: #fff; }
+
+/* Large equal that spans visually double height */
+.equal {
+  width: var(--equal-w);
+  /* make it visually taller (2 rows) */
+  height: calc(var(--btn-h) * 2 + var(--gap));
+  border-radius: 12px;
+  align-self: stretch;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+}
+
+/* zero spans two columns so "0" looks correct like a calculator */
+.zero {
+  grid-column: span 2;
+  text-align: left;
+  padding-left: 18px;
+  font-weight: 600;
+}
+
+/* smaller labels for function keys */
+.func-grid button { font-size: 15px; padding: 0 6px; }
+
+/* responsive tweak */
+@media (max-width: 620px) {
+  .calculator { width: 96%; padding: 14px; }
+  :root { --btn-h: 48px; --equal-w: 72px; --gap: 8px; }
+  .display { font-size: 22px; min-height: 48px; }
+}
