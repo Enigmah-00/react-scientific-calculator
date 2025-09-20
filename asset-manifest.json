@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Enigmah-00/react-scientific-calculator/static/css/main.f82956ea.css",
+    "main.js": "/Enigmah-00/react-scientific-calculator/static/js/main.e67b36cd.js",
+    "static/js/453.ec64562d.chunk.js": "/Enigmah-00/react-scientific-calculator/static/js/453.ec64562d.chunk.js",
+    "index.html": "/Enigmah-00/react-scientific-calculator/index.html",
+    "main.f82956ea.css.map": "/Enigmah-00/react-scientific-calculator/static/css/main.f82956ea.css.map",
+    "main.e67b36cd.js.map": "/Enigmah-00/react-scientific-calculator/static/js/main.e67b36cd.js.map",
+    "453.ec64562d.chunk.js.map": "/Enigmah-00/react-scientific-calculator/static/js/453.ec64562d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f82956ea.css",
+    "static/js/main.e67b36cd.js"
+  ]
+}
